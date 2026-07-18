@@ -40,11 +40,13 @@ This list is [CC0](LICENSE). Individual addons and asset packs keep their own li
 From this repo (PowerShell on Windows):
 
 ```powershell
-cd path\to\awesome-blender-starter-suite
+cd awesome-blender-starter-suite
 .\download_assets.ps1
 # Optional: open all pack websites
 .\download_assets.ps1 -OpenManualLinks
 ```
+
+If you cloned elsewhere, `cd` into that clone folder first (the one that contains `download_assets.ps1`).
 
 The script creates `assets/` folders, grabs a sample CC0 HDRI when the URL works, and writes `assets/DOWNLOAD_LINKS.md` for manual packs (Kenney, Quaternius, Poly Haven, etc.).
 

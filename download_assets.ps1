@@ -35,7 +35,7 @@ function Get-File([string]$Url, [string]$OutFile) {
     Invoke-WebRequest -Uri $Url -OutFile $OutFile -UseBasicParsing
 }
 
-Write-Host "=== Awesome Blender Starter Suite — asset bootstrap ==="
+Write-Host "=== Awesome Blender Starter Suite - asset bootstrap ==="
 Write-Host "Root: $Root"
 
 $dirs = @(
@@ -55,13 +55,13 @@ $dirs = @(
 
 foreach ($d in $dirs) { Ensure-Dir $d }
 
-# Packs with reasonably stable direct downloads (may change — check source if 404)
+# Packs with reasonably stable direct downloads (may change - check source if 404)
 $directDownloads = @(
     @{
-        Name   = "Poly Haven sample — Studio Small 09 HDRI (1k)"
+        Name   = "Poly Haven sample - Studio Small 09 HDRI (1k)"
         Url    = "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/studio_small_09_1k.hdr"
         Out    = Join-Path $Root "hdris\studio_small_09_1k.hdr"
-        Note   = "CC0 — more at https://polyhaven.com/hdris"
+        Note   = "CC0 - more at https://polyhaven.com/hdris"
     }
 )
 
@@ -73,7 +73,7 @@ if (-not $SkipDownload) {
             }
             else {
                 Get-File -Url $item.Url -OutFile $item.Out
-                Write-Host "OK: $($item.Name) — $($item.Note)"
+                Write-Host "OK: $($item.Name) - $($item.Note)"
             }
         }
         catch {
@@ -83,8 +83,8 @@ if (-not $SkipDownload) {
 }
 
 $manualLinks = @(
-    @{ Name = "Poly Haven (HDRIs, textures, models — CC0)"; Url = "https://polyhaven.com/" },
-    @{ Name = "ambientCG (PBR materials — CC0)"; Url = "https://ambientcg.com/" },
+    @{ Name = "Poly Haven (HDRIs, textures, models - CC0)"; Url = "https://polyhaven.com/" },
+    @{ Name = "ambientCG (PBR materials - CC0)"; Url = "https://ambientcg.com/" },
     @{ Name = "Kenney Assets (CC0 game kits)"; Url = "https://kenney.nl/assets" },
     @{ Name = "Quaternius (CC0 low-poly)"; Url = "https://quaternius.com/" },
     @{ Name = "KayKit free packs"; Url = "https://kaylousberg.com/" },
