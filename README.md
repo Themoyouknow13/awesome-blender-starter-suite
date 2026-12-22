@@ -204,6 +204,7 @@ Prioritize **CC0** for commercial freedom. Still read each pack page.
 | **Poly Haven Textures** | Seamless PBR sets | [polyhaven.com/textures](https://polyhaven.com/textures) | CC0 | Tileables |
 | **Poly Haven Models** | Props / scans | [polyhaven.com/models](https://polyhaven.com/models) | CC0 | Background hero props |
 | **ambientCG** | PBR materials | [ambientcg.com](https://ambientcg.com/) | CC0 | Fast material library |
+| **Seamless Texture CC0 Pack** | 38 tileable 1024px WebP albedo textures + 2x2 seam preview | [seamlesstexture.com/cc0-seamless-texture-pack](https://seamlesstexture.com/cc0-seamless-texture-pack) | CC0-1.0 (this pack) | Quick tileable albedo maps; save to `assets/textures/` with pack Blender UV scale presets |
 | **Kenney.nl** | Game kits, UI, audio, nature, platformer | [kenney.nl/assets](https://kenney.nl/assets) | CC0 | Prototyping king |
 | **Quaternius** | Low-poly characters, creatures, environments | [quaternius.com](https://quaternius.com/) | CC0 | Stylized games / animatics |
 | **KayKit** | High-quality free dungeon / character kits | [kaylousberg.com](https://kaylousberg.com/) | Free packs — check terms | Blockouts & stylized scenes |
