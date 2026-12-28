@@ -206,6 +206,7 @@ Prioritize **CC0** for commercial freedom. Still read each pack page.
 | **ambientCG** | PBR materials | [ambientcg.com](https://ambientcg.com/) | CC0 | Fast material library |
 | **Kenney.nl** | Game kits, UI, audio, nature, platformer | [kenney.nl/assets](https://kenney.nl/assets) | CC0 | Prototyping king |
 | **Quaternius** | Low-poly characters, creatures, environments | [quaternius.com](https://quaternius.com/) | CC0 | Stylized games / animatics |
+| **Horrd** | AI-assisted furniture, lighting and street props in GLB with editable Blender sources | [horrd.com/models](https://horrd.com/models/) | CC0 | Import GLB via File → Import → glTF 2.0 in a metric scene |
 | **KayKit** | High-quality free dungeon / character kits | [kaylousberg.com](https://kaylousberg.com/) | Free packs — check terms | Blockouts & stylized scenes |
 | **OpenGameArt** | Mixed 2D/3D (filter CC0) | [opengameart.org](https://opengameart.org/) | Mixed — filter CC0 | Odds & ends |
 | **itch.io CC0** | Community free packs | [itch.io CC0 tag](https://itch.io/game-assets/free/tag-cc0) | CC0 (verify) | Variety |
